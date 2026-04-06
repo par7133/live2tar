@@ -5,4 +5,6 @@ These scripts are supplied AS-IS, we don't take any responsibility for their mis
 
 For any need of software additions, plugins and improvements please write to info@numode.eu
 
-To help please donate by clicking https://gaox.eu/l/dona1 and filling the form.
+To help please donate by clicking https://gaox.io/l/dona1 and filling the form.
+
+Feedback: code@gaox.eu
